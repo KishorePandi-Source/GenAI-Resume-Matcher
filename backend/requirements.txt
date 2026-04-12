@@ -1,0 +1,15 @@
+pypdf
+fastapi
+uvicorn
+python-dotenv
+google-generativeai
+scikit-learn
+numpy
+
+
+#Uvicorn is a lightning-fast, lightweight ASGI 
+#(Asynchronous Server Gateway Interface) web server for Python, 
+#designed to run asynchronous frameworks like FastAPI and Starlette. 
+#It acts as the bridge between your code and the internet, 
+#supporting HTTP/1.1 and WebSockets to 
+#handle high-concurrency applications
